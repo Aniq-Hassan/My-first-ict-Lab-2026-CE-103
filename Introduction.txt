@@ -1,1 +1,2 @@
 My Name is Aniq Hassan.   I am learning Git and Github.    This is my first repository
+I am Excited to learn new technologies
