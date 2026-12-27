@@ -1,2 +1,11 @@
-# My-first-ict-Lab 2026-CE-103
-My ict lab portfolio
+# My First Github Repository
+welcome to my github repository
+#    ABOUT ME
+I am ANIQ HASSAN
+ A first semester University student
+ From Department of Computer Engineering
+
+ I KNOW 
+ MS WORD 
+ MS EXCEL 
+ SNAP
