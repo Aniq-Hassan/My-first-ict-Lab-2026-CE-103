@@ -9,3 +9,7 @@ I am ANIQ HASSAN
  MS WORD 
  MS EXCEL 
  SNAP
+
+## Hobbies
+Gaming
+Cricket 
